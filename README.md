@@ -1,8 +1,8 @@
 # Power BI Analytics Portfolio
 
-**Samuel Taiwo Grace** | Mathematics Graduate · Data Analytics & Business Intelligence
+**Samuel Taiwo Grace** | First class Industrial Mathematics Graduate · Data Analytics & Business Intelligence
 
-Welcome to my Power BI portfolio. I am a Mathematics graduate of the Federal University of Technology, Akure (FUTA), with an interest in data science, business intelligence, and transforming data into actionable insights.
+Welcome to my Power BI portfolio. I am an Industrial Mathematics graduate of the Federal University of Technology, Akure (FUTA), with an interest in data science, business intelligence, and transforming data into actionable insights.
 
 This repository brings together ten Power BI projects across finance, education, retail, logistics, automotive sales, and healthcare. Each project includes a direct Power BI link and, where available, dashboard previews.
 
